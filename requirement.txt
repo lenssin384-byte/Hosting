@@ -1,0 +1,10 @@
+pyTelegramBotAPI
+psutil
+requests
+Flask
+qrcode
+Pillow
+cryptography
+aiohttp_socks
+requests>=2.31.0
+urllib3>=2.0.0
